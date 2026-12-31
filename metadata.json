@@ -1,0 +1,6 @@
+{
+  "name": "GGG Financials",
+  "description": "Controle de finanças pessoais, importação inteligente de extratos bancários e consolidação de patrimônio e investimentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
